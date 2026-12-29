@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "F F",
+  "FFF",
+  "FFF"
+ ],
+ "key": {
+  "F": "firemod:fire_ingot"
+ },
+ "result": {
+  "id": "firemod:fire_chestplate",
+  "count": 1
+ }
+}

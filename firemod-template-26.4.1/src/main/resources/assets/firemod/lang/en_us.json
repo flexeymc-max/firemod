@@ -1,0 +1,14 @@
+{
+ "item.firemod.fire_ingot": "Fire Ingot",
+ "item.firemod.fire_wand": "Fire Wand",
+ "item.firemod.fire_sword": "Fire Sword",
+ "item.firemod.fire_pickaxe": "Fire Pickaxe",
+ "item.firemod.fire_axe": "Fire Axe",
+ "item.firemod.fire_shovel": "Fire Shovel",
+ "item.firemod.fire_hoe": "Fire Hoe",
+ "item.firemod.fire_helmet": "Fire Helmet",
+ "item.firemod.fire_chestplate": "Fire Chestplate",
+ "item.firemod.fire_leggings": "Fire Leggings",
+ "item.firemod.fire_boots": "Fire Boots",
+ "itemGroup.firemod": "Fire Mod"
+}

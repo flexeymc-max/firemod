@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "firemod:fire"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "firemod:fire"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "firemod:fire"
+   }
+  ]
+ }
+}

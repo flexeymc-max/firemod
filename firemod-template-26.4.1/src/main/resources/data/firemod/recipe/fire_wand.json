@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "F F",
+  "FCF",
+  " B "
+ ],
+ "key": {
+  "F": "firemod:fire_ingot",
+  "C": "minecraft:end_crystal",
+  "B": "minecraft:iron_bars"
+ },
+ "result": {
+  "id": "firemod:fire_wand",
+  "count": 1
+ }
+}

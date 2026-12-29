@@ -1,0 +1,18 @@
+{
+ "schemaVersion": 1,
+ "id": "firemod",
+ "version": "1.0.0",
+ "name": "Fire Mod",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.example.firemod.FireMod"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.20.1",
+  "minecraft": "~26.4",
+  "java": ">=25",
+  "fabric-api": "*"
+ }
+}
