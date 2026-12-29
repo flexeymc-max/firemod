@@ -48,9 +48,9 @@ public class FireMod implements ModInitializer {
         add("fire_wand", FireWandItem::new, new Item.Properties().durability(500));
         add("fire_sword", Item::new, new Item.Properties().sword(tool, 3.0F, -2.4F));
         add("fire_pickaxe", Item::new, new Item.Properties().pickaxe(tool, 1.0F, -2.8F));
-        add("fire_axe", p -> new AxeItem(tool, 5.0F, -3.0F, p), new Item.Properties());
-        add("fire_shovel", p -> new ShovelItem(tool, 1.5F, -3.0F, p), new Item.Properties());
-        add("fire_hoe", p -> new HoeItem(tool, -4.0F, 0.0F, p), new Item.Properties());
+        add("fire_axe", Item::new, new Item.Properties().axe(tool, 5.0F, -3.0F));
+        add("fire_shovel", Item::new, new Item.Properties().shovel(tool, 1.5F, -3.0F));
+        add("fire_hoe", Item::new, new Item.Properties().hoe(tool, -4.0F, 0.0F));
         for (ArmorType type : new ArmorType[] {ArmorType.HELMET, ArmorType.CHESTPLATE, ArmorType.LEGGINGS, ArmorType.BOOTS}) {
             add("fire_" + type.getName(), Item::new,
                     new Item.Properties().humanoidArmor(armor, type).durability(type.getDurability(45)));
